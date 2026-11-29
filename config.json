@@ -1,9 +1,19 @@
 {
   "paywall_aktif": false,
   "kurucu_muafiyeti": true,
-  "ucretli_moduller": {
-    "kotu_gun_pro": false,
-    "sinirsiz_cuzdan": false,
-    "rapor_disa_aktar": false
+  "reklamlar_aktif": false,
+  "gorunurluk": {
+    "kotu_gun_provasi": false,
+    "ozel_temalar": false,
+    "bulut_yedekleme": false
+  },
+  "pro_moduller": {
+    "reklamsiz": true,
+    "odeme_hatirlatici": false,
+    "butce_limit_uyari": false,
+    "pdf_excel_rapor": false,
+    "kotu_gun_provasi": true,
+    "ozel_temalar": true,
+    "bulut_yedekleme": true
   }
 }
