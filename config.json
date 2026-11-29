@@ -1,0 +1,9 @@
+{
+  "paywall_aktif": false,
+  "kurucu_muafiyeti": true,
+  "ucretli_moduller": {
+    "kotu_gun_pro": false,
+    "sinirsiz_cuzdan": false,
+    "rapor_disa_aktar": false
+  }
+}
