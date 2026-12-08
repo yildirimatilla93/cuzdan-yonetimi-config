@@ -3,6 +3,9 @@
   "kurucu_muafiyeti": true,
   "reklamlar_aktif": false,
   "gorunurluk": {
+    "odeme_hatirlatici": true,
+    "butce_limit_uyari": true,
+    "pdf_excel_rapor": false,
     "kotu_gun_provasi": false,
     "ozel_temalar": false,
     "bulut_yedekleme": false
@@ -11,7 +14,7 @@
     "reklamsiz": true,
     "odeme_hatirlatici": false,
     "butce_limit_uyari": false,
-    "pdf_excel_rapor": false,
+    "pdf_excel_rapor": true,
     "kotu_gun_provasi": true,
     "ozel_temalar": true,
     "bulut_yedekleme": true
